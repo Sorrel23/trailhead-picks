@@ -36,3 +36,7 @@
 - 600–1,200 words, ≥ 3 Amazon links (5–10 typical), each pick in a `<div class="pick" markdown="1">` block.
 - Must pass `python3 scripts/check_post.py <file>`.
 - Log it in `_data/topics.json`: `{"date","slug","format","keyword"}`. Never publish a keyword already in the log.
+
+## Run notes
+- 2026-12-01 (November recap): Google 3-month totals are 2 clicks / 96 impressions, avg position 44. Nearly all impressions come from gift queries with backpacking/camping wording: "gifts for backpackers" (18) plus "backpacker gifts", "gift ideas for backpackers", "camping stocking stuffers" (7), "backpacking stocking stuffers". The only clicks came from "best gift for hikers" (gifts-for-winter-hikers) and best-hand-warmers. Pinterest analytics are stuck at 10/21–11/20 (95 impressions, 1 outbound click). No Associates numbers reported yet. Bing Webmaster Tools is signed out in Chrome (IndexNow still pings Bing).
+- What's next: through ~Dec 20, keep gift and stocking-stuffer topics in backpacking/camping wording and refresh the gift guides that get impressions (Quick picks, query-matching FAQs). After Dec 20, switch to winter problem-solving "best X for Y" posts (traction, headlamps, layering, snowshoeing, warm hands/feet) and New Year "start hiking" guides, since those keep selling after the gift season.
