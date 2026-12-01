@@ -13,6 +13,14 @@ Shopping for someone who already has a tent and a sleeping bag can feel tricky. 
 
 We built this list from published gift guides and gear tests at GearJunkie and Treeline Review, plus owner feedback. Picks are grouped from stocking-stuffer size up to a big-ticket splurge, and each one includes who should skip it so you don't buy something they'll never pack.
 
+**Quick picks**
+
+- Best small gift or stocking stuffer: {% include amzn.html q="FLEXTAIL Tiny Pump X" text="FLEXTAIL Tiny Pump X on Amazon" %}
+- Coziest gift for the campsite: {% include amzn.html q="Rumpl Original Puffy Blanket" text="Rumpl Original Blanket on Amazon" %}
+- Splurge for the camp cook: {% include amzn.html q="Camp Chef Pro 14 two burner" text="Camp Chef Pro 14 on Amazon" %}
+
+More small gifts are in our [camping stocking stuffers]({{ site.baseurl }}/stocking-stuffers-for-hikers/) section, and for a parent who camps, see [outdoor gifts for dad]({{ site.baseurl }}/outdoor-gifts-for-dad/).
+
 ## Small gifts and stocking stuffers
 
 <div class="pick" markdown="1">
