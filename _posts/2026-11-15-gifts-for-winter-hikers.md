@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "9 Gifts for Winter Hikers Who Already Own All the Gear"
+title: "Best Gifts for Hikers Who Have Everything: 9 Winter Picks"
 date: 2026-11-15
-description: "Cold-weather gifts hikers actually use: warm hands, dry feet, hot drinks, and a way to call for help with no cell signal."
+description: "The best gifts for hikers who have everything: winter picks for warm hands, dry feet, hot drinks and calling for help with no cell signal."
 pin_title: "Gifts for Winter Hikers (That They'll Actually Use)"
 pin_text: "9 cold-weather picks, from stocking stuffers to splurges"
 keywords: [gifts for hikers, winter hiking gifts, hiking stocking stuffers]
