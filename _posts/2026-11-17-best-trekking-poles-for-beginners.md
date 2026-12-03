@@ -111,4 +111,12 @@ Most new hikers do best with **telescoping poles with lever locks**. Lever (flic
 
 Stand in hiking shoes with the pole tip on the ground and adjust until your elbow sits near a right angle. Shorten a little for climbs and lengthen for descents. If you're giving poles as a gift, choose an adjustable pair so the recipient can dial in their own fit.
 
+## Trekking pole FAQ
+
+**How do I pick trekking poles?** Decide three things in order. First the lock: lever locks are the easiest for beginners to adjust. Then the shaft: aluminum is tougher and cheaper, carbon is lighter but can snap. Then the grip: cork handles sweat well, foam is soft and light. Finish with the sizing tip above. If you want one answer, the {% include amzn.html asin="B09RX19TMP" text="Leki Legacy Lite" %} checks every box for a first pair.
+
+**Are trekking poles worth it for beginners?** For most new hikers, yes. They take strain off knees on descents and add balance on creek crossings and icy patches. If you're not sure you'll use them, start with a low-cost pair like the {% include amzn.html asin="B00XM0YGW8" text="Cascade Mountain Tech poles" %} and upgrade later.
+
+**What are the best trekking poles for winter hiking?** Look for snow baskets and a pole that adjusts easily with gloves on. The {% include amzn.html asin="B07DJCJVS3" text="MSR DynaLock Ascent Carbon" %} is our winter pick. Poles add balance but not grip, so pair them with traction from our [best microspikes]({{ site.baseurl }}/best-microspikes-for-winter-hiking/) guide. Heading out on snow? See [best snowshoes for beginners]({{ site.baseurl }}/best-snowshoes-for-beginners/) and [how to keep your feet warm on winter hikes]({{ site.baseurl }}/how-to-keep-feet-warm-winter-hiking/).
+
 Looking for more ideas? See our [gifts for winter hikers]({{ site.baseurl }}/gifts-for-winter-hikers/) and [gifts for campers]({{ site.baseurl }}/gifts-for-campers/).
