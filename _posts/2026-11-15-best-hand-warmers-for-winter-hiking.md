@@ -115,3 +115,9 @@ There are three main types. **Rechargeable** warmers are small battery bricks yo
 ## Tips that make any warmer work better
 
 Hand warmers do the most good in mittens, which keep your fingers together and the heat in one place. Wear a thin liner glove underneath so you can handle zippers without exposing bare skin. Keep rechargeables in an inside pocket when you aren't using them, since cold batteries lose capacity fast. And don't put any warmer directly against bare skin for long stretches. The higher settings on these rechargeables get hot enough to need a layer between you and the unit.
+
+## Warm gloves and other cold-weather add-ons
+
+A hand warmer only works as well as the glove around it. For deep cold, {% include amzn.html q="Outdoor Research Alti II GORE-TEX Mitts" text="Outdoor Research Alti II Mitts on Amazon" %} are the warmest non-heated pair Treeline Review tested. For wet snow, the {% include amzn.html q="Dakine Titan GORE-TEX Glove" text="Dakine Titan GORE-TEX on Amazon" %} has a back-of-hand pocket made for a warmer.
+
+Compare all eight in our guide to the [best gloves for winter hiking]({{ site.baseurl }}/best-gloves-for-winter-hiking/). Then see [how to keep your feet warm]({{ site.baseurl }}/how-to-keep-feet-warm-winter-hiking/), the [best headlamps for winter hiking]({{ site.baseurl }}/best-headlamps-for-winter-hiking/) and the [best thermos for hiking]({{ site.baseurl }}/best-thermos-for-hiking/).
