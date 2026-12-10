@@ -1,8 +1,8 @@
 ---
 layout: post
-title: "Best Microspikes for Winter Hiking: 7 Traction Picks for Ice"
+title: "Best Microspikes for Winter Hiking 2026–27: 7 Traction Picks"
 date: 2026-11-19 05:00:00 -0600
-description: "The best microspikes (micro crampons) for winter hiking, from Kahtoola MICROspikes to budget Yaktrax, with who should skip each and sizing tips."
+description: "The best microspikes (micro crampons) for winter hiking in 2026–27, from Kahtoola MICROspikes to budget Yaktrax, plus who should skip each."
 pin_title: "Best Microspikes for Winter Hiking (Great Hiker Gift)"
 pin_text: "7 ice traction picks for icy trails, from budget to burly"
 keywords: "best microspikes for winter hiking, best micro crampons, micro crampons for hiking, microspikes for hiking, ice cleats for hiking, winter traction devices, Kahtoola MICROspikes, gifts for winter hikers"
