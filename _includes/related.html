@@ -1,12 +1,12 @@
 {%- assign others = site.posts | where_exp: "p", "p.url != page.url" -%}
-{%- assign gifts = others | where_exp: "p", "p.tags contains 'gift guide'" -%}
-{%- if gifts.size > 0 -%}
-<div class="related"><h2>Holiday gift guides</h2><ul>
-{%- for p in gifts limit: 4 -%}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>{%- endfor -%}
+{%- assign winter = others | where_exp: "p", "p.tags contains 'winter hiking'" -%}
+{%- if winter.size > 0 -%}
+<div class="related"><h2>Winter hiking gear guides</h2><ul>
+{%- for p in winter limit: 4 -%}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>{%- endfor -%}
 </ul></div>
 {%- endif -%}
 {%- assign rest = "" | split: "" -%}
-{%- for p in others -%}{%- unless p.tags contains 'gift guide' -%}{%- assign rest = rest | push: p -%}{%- endunless -%}{%- endfor -%}
+{%- for p in others -%}{%- unless p.tags contains 'winter hiking' -%}{%- assign rest = rest | push: p -%}{%- endunless -%}{%- endfor -%}
 {%- if rest.size > 0 -%}
 <div class="related"><h2>More picks</h2><ul>
 {%- for p in rest limit: 5 -%}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>{%- endfor -%}
