@@ -19,6 +19,13 @@ We built this list from published gift guides and reviews at Treeline Review, Se
 - Best practical gift: {% include amzn.html q="Sawyer Squeeze water filter" text="Sawyer Squeeze on Amazon" %}
 - Best splurge: {% include amzn.html q="Sea to Summit Ether Light XT Insulated sleeping pad" text="Sea to Summit Ether Light XT on Amazon" %}
 
+**Spending a holiday gift card on yourself?** Fix your biggest trail annoyance first:
+
+- Slow water stops: {% include amzn.html q="Sawyer Squeeze water filter" text="Sawyer Squeeze on Amazon" %}
+- Bad sleep: {% include amzn.html q="Sea to Summit Ether Light XT Insulated sleeping pad" text="Ether Light XT on Amazon" %}
+- Bulky camp kitchen: {% include amzn.html q="Jetboil Stash cooking system" text="Jetboil Stash on Amazon" %}
+- Hiking this winter? Start with our [winter hiking gear list for beginners]({{ site.baseurl }}/winter-hiking-gear-list-for-beginners/).
+
 ## Stocking stuffers
 
 <div class="pick" markdown="1">
