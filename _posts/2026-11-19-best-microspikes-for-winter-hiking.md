@@ -113,6 +113,12 @@ Size for the footwear they'll actually wear in winter. Insulated winter boots ar
 
 For most winter hikers, the Kahtoola MICROspikes are the one to get. Choose the Black Diamond Distance Spike if light weight and easy on-and-off matter most, the Hillsound Trail Crampon for steep packed snow, and NANOspikes or Yaktrax for town. Whatever you pick, size it to their winter boots, and tuck a stuff sack in so wet spikes don't soak the rest of their pack.
 
+## Which boots work with microspikes?
+
+Traction grips best on a boot with a firm toe and a standard-size sole. Treeline Review found the {% include amzn.html asin="B0CS7LRWG5" text="Oboz Bangtail" %} fits easily within normal traction sizes and protects your toes from the harness. It also liked the warmer {% include amzn.html asin="B0CS6XZ3B6" text="Oboz Bridger Insulated" %} with crampons and snowshoes. Very thick soles, like the HOKA Kaha 2 Frost, may need a larger size of traction device.
+
+Need more room in the toes? See our [best winter hiking boots for wide feet]({{ site.baseurl }}/best-winter-hiking-boots-for-wide-feet/), which includes men's and women's wide sizes.
+
 ## Micro crampon FAQ
 
 **Are microspikes the same as micro crampons?** For hikers, yes. "Micro crampons" is a common name for the same kind of traction: short spikes or chains on a stretchy harness that pulls over your boots. Kahtoola's MICROspikes are the best-known example, and Hillsound calls its version a Trail Crampon. The picks above are the best micro crampons for most winter trails.
