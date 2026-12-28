@@ -18,6 +18,27 @@ sitemap: false
     {%- endcomment -%}
     {%- assign feed_start = 20261117 -%}
     {%- assign pin_paths = site.static_files | where_exp: "f", "f.path contains '/assets/pins/'" | map: "path" | join: "|" -%}
+    {%- comment -%}
+      Extra pins for older posts: one entry per pin in _data/repins.json (newest first), each with an
+      unused image variant (1 or 2), a new title and new text. The ?pin= suffix gives each a unique link.
+    {%- endcomment -%}
+    {%- for r in site.data.repins limit: 10 -%}
+      {%- assign post = site.posts | where: "slug", r.slug | first -%}
+      {%- capture img_path %}/assets/pins/{{ r.slug }}-{{ r.variant }}.png{% endcapture -%}
+      {%- if post and pin_paths contains img_path -%}
+      {%- assign img = site.url | append: site.baseurl | append: img_path -%}
+      {%- capture link %}{{ post.url | absolute_url }}?pin={{ r.variant }}{% endcapture %}
+    <item>
+      <title>{{ r.title | xml_escape }}</title>
+      <link>{{ link }}</link>
+      <guid isPermaLink="true">{{ link }}</guid>
+      <pubDate>{{ r.date | append: " 06:00:00 -0600" | date_to_rfc822 }}</pubDate>
+      <description>{{ r.text | xml_escape }}</description>
+      <enclosure url="{{ img }}" type="image/png" length="0"/>
+      <media:content url="{{ img }}" medium="image" type="image/png"/>
+    </item>
+      {%- endif -%}
+    {%- endfor %}
     {%- for post in site.posts limit: 25 -%}
       {%- assign img_path = "/assets/pins/" | append: post.slug | append: ".png" -%}
       {%- assign pdate = post.date | date: "%Y%m%d" | plus: 0 -%}
