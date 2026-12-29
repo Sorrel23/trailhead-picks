@@ -21,6 +21,14 @@ We built this list from published gift guides and gear tests at GearJunkie and T
 
 More small gifts are in our [camping stocking stuffers]({{ site.baseurl }}/stocking-stuffers-for-hikers/) section, and for a parent who camps, see [outdoor gifts for dad]({{ site.baseurl }}/outdoor-gifts-for-dad/).
 
+**Camping in the cold this winter?** Warm sleep comes before a nicer campsite. These are the first things to add to a kit they (or you) already own:
+
+- Block the cold ground: {% include amzn.html q="NEMO Switchback sleeping pad regular" text="NEMO Switchback foam pad on Amazon" %}
+- Stretch a sleeping bag that's nearly warm enough: {% include amzn.html asin="B0D95624RR" text="Sea to Summit Reactor Fleece liner on Amazon" %}
+- Carry hot water to bed: {% include amzn.html asin="B08XWNR6H9" text="Nalgene 32 oz bottle on Amazon" %}
+
+Our guide on [how to stay warm in a tent in winter]({{ site.baseurl }}/how-to-stay-warm-in-a-tent-in-winter/) covers who should skip each one and what to buy first.
+
 ## Small gifts and stocking stuffers
 
 <div class="pick" markdown="1">
