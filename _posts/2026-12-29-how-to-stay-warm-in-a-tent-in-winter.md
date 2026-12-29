@@ -11,7 +11,7 @@ tags: [how to, winter, winter camping, camping, backpacking]
 
 If you've shivered through a night in a good sleeping bag, the bag may not be the problem. The ground pulls heat out of you all night, and the insulation under your body is squashed flat. So the first thing to fix is usually what you're lying on.
 
-Here's what to do, in the order we'd spend the money. The advice draws on REI's winter camping guide, SectionHiker and Backpacker, and the picks lean on published testing at Backpacker, GearJunkie, OutdoorGearLab, Advnture and Outdoor Life.
+Here's what to do, in the order we'd spend the money. The advice draws on REI's winter camping guide, SectionHiker and Backpacker, and the picks lean on published testing at Backpacker, GearJunkie, Advnture and Outdoor Life.
 
 **Start here**
 
