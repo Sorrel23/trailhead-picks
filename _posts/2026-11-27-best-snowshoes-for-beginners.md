@@ -19,6 +19,14 @@ The hard part is choosing. Beginner snowshoes range from foam "slippers for the 
 - Best budget kit (poles included): {% include amzn.html asin="B0BF77C811" text="Retrospec Drifter bundle on Amazon" %}
 - Best for big boots and deep snow: {% include amzn.html asin="B087W7NGXK" text="Tubbs Frontier on Amazon" %}
 
+**Add these to your first pair**
+
+- Poles for balance in snow: {% include amzn.html asin="B07JKK1PY3" text="MSR DynaLock Ascent on Amazon" %}
+- Gaiters to keep snow out of your boots: {% include amzn.html asin="B0D6SS871C" text="Outdoor Research Crocodile on Amazon" %}
+- Waterproof gloves for cold bindings: {% include amzn.html asin="B0CTZZ2ZJG" text="Dakine Titan GORE-TEX on Amazon" %}
+
+Not sure about clothes? See [what to wear snowshoeing]({{ site.baseurl }}/what-to-wear-snowshoeing/).
+
 ## How to choose beginner snowshoes
 
 Size them by load, not shoe size. GearJunkie suggests checking each model's maximum recommended load: for day trips, it should be about 20 pounds more than your body weight to cover your pack. Longer snowshoes float better in powder, while shorter ones are easier to turn on packed trails and hills.
