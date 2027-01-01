@@ -172,5 +172,11 @@
     "slug": "what-to-wear-snowshoeing",
     "format": "checklist",
     "keyword": "what to wear snowshoeing"
+  },
+  {
+    "date": "2027-01-01",
+    "slug": "best-hiking-daypack-for-beginners",
+    "format": "best X for Y",
+    "keyword": "best hiking daypack for beginners"
   }
 ]
