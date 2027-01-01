@@ -19,8 +19,9 @@ We built this list from published gift guides and reviews at Treeline Review, Se
 - Best practical gift: {% include amzn.html q="Sawyer Squeeze water filter" text="Sawyer Squeeze on Amazon" %}
 - Best splurge: {% include amzn.html q="Sea to Summit Ether Light XT Insulated sleeping pad" text="Sea to Summit Ether Light XT on Amazon" %}
 
-**Spending a holiday gift card on yourself?** Fix your biggest trail annoyance first:
+**Shopping for yourself, or spending a gift card?** Fix your biggest trail annoyance first:
 
+- A pack that hurts on day hikes: {% include amzn.html asin="B0FGXX12RF" text="Osprey Sportlite 25 on Amazon" %} or compare [7 beginner daypacks]({{ site.baseurl }}/best-hiking-daypack-for-beginners/)
 - Slow water stops: {% include amzn.html q="Sawyer Squeeze water filter" text="Sawyer Squeeze on Amazon" %}
 - Bad sleep: {% include amzn.html q="Sea to Summit Ether Light XT Insulated sleeping pad" text="Ether Light XT on Amazon" %}
 - Bulky camp kitchen: {% include amzn.html q="Jetboil Stash cooking system" text="Jetboil Stash on Amazon" %}
