@@ -19,6 +19,14 @@ We built it from Fresh Off The Grid's outdoor gifts for women, GearJunkie's 2026
 - Best wear-everywhere gift: {% include amzn.html asin="B0D7KPN4KN" text="Cotopaxi Women's Fuego Down Vest on Amazon" %}
 - Best splurge: {% include amzn.html asin="B0BFBZR4KW" text="Garmin inReach Messenger on Amazon" %}
 
+**Shopping for Valentine's Day?** Add something you'll use together:
+
+- A camp chair for two: {% include amzn.html asin="B0DQVKQ4FC" text="Kelty Loveseat on Amazon" %}
+- A toast at the overlook: {% include amzn.html asin="B00HX1931G" text="GSI nesting wine glasses on Amazon" %}
+- A book for planning your next trip: {% include amzn.html asin="1426220952" text="100 Hikes of a Lifetime on Amazon" %}
+
+Our [Valentine's Day gifts for hikers]({{ site.baseurl }}/valentines-day-gifts-for-hikers/) guide has all 8 picks and who should skip each one.
+
 ## Gear she'll carry every hike
 
 <div class="pick" markdown="1">
